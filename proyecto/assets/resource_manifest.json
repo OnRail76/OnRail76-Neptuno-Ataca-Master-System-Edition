@@ -1,0 +1,77 @@
+[
+  {
+    "stage": 1,
+    "boss": "01_ACORAZADO_GLACIAL",
+    "size": [
+      85,
+      88
+    ],
+    "targets": [
+      64,
+      80,
+      104,
+      120
+    ],
+    "target_y": 48
+  },
+  {
+    "stage": 2,
+    "boss": "02_RODAS_II",
+    "size": [
+      128,
+      88
+    ],
+    "targets": [
+      48,
+      72,
+      112,
+      144
+    ],
+    "target_y": 56
+  },
+  {
+    "stage": 3,
+    "boss": "03_TANQUE_MAESTRO",
+    "size": [
+      118,
+      88
+    ],
+    "targets": [
+      48,
+      80,
+      104,
+      136
+    ],
+    "target_y": 56
+  },
+  {
+    "stage": 4,
+    "boss": "04_EIFFEL_MUTANTE",
+    "size": [
+      97,
+      88
+    ],
+    "targets": [
+      56,
+      80,
+      104,
+      128
+    ],
+    "target_y": 64
+  },
+  {
+    "stage": 5,
+    "boss": "05_TRONO_HELADO_XV",
+    "size": [
+      109,
+      88
+    ],
+    "targets": [
+      56,
+      80,
+      104,
+      128
+    ],
+    "target_y": 56
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "region": "pal",
+  "sha256": "7d6d0e79b1f5f5685edd8a012c01635236389eb2170632ab3951473e6fd08352",
+  "ram_modified": false,
+  "held_down_not_double": true,
+  "incorrect_sequence_rejected": true,
+  "down_down_button2_enabled": true,
+  "1000_frames_without_life_loss": true,
+  "persists_next_stage": true,
+  "normal_damage_and_reset": true
+}

@@ -1,10 +1,18 @@
 # NEPTUNO ATACA — Master System Edition
 
-**Tony C. Ware · Sega Master System · V1.0**
+<p align="center"><img src="arte/caratula_oficial.png" width="440" alt="Carátula oficial de NEPTUNO ATACA — Master System Edition"></p>
 
-Matamarcianos vertical de cinco fases. Pilota el Cielo Rojo, interceptor aeroespacial de la Fuerza Anti Mutante Europea (F.A.M.E.), para detener la invasión de los mutantes de Neptuno.
+**Tony C. Ware · Sega Master System · V1.0 · 2026**
 
-> Publicación en preparación: la ROM V1.0 está verificada localmente, pero los archivos binarios y la carátula todavía no se han transferido a GitHub.
+Matamarcianos vertical de cinco fases. Los mutantes helados de Neptuno pretenden apoderarse de la energía del Sol. La Fuerza Anti Mutante Europea (F.A.M.E.) despliega su interceptor aeroespacial **Cielo Rojo**. Tú estás a sus mandos.
+
+## Descarga y controles
+
+- [ROM oficial V1.0 (.sms)](NEPTUNO_ATACA_SMS_V1.0.sms) — 256 KiB.
+- Cruceta: movimiento en ocho direcciones. Botón 1: comenzar y disparar.
+- Tres vidas iniciales, cápsulas de mejora y reparación.
+
+## Campaña
 
 | Fase | Escenario | Jefe |
 | --- | --- | --- |
@@ -14,18 +22,41 @@ Matamarcianos vertical de cinco fases. Pilota el Cielo Rojo, interceptor aeroesp
 | 4 | Francia nocturna | Eiffel Mutante |
 | 5 | Barcelona | Trono Helado XV |
 
-## Controles
+Diez patrones aéreos, enemigos terrestres, cinco jefes con múltiples módulos, banda sonora PSG original y escena final sobre Barcelona.
 
-- Cruceta: movimiento en ocho direcciones.
-- Botón 1: comenzar y disparar.
-- Tres vidas iniciales; cápsulas de mejora y reparación.
+## Capturas de la ROM
 
-## V1.0
+<p align="center"><img src="atlas/img/titulo.png" width="256" alt="Título"> <img src="atlas/img/juego1.png" width="256" alt="Fase 1"> <img src="atlas/img/jefe2.png" width="256" alt="Rodas II"></p>
 
-ROM de 256 KiB. La edición V1.0 conserva exactamente el binario de la última revisión V0.7 aportada por el autor, reproducido desde el código fuente y con checksum Sega correcto.
+## Documentación y recursos
 
-SHA-256 de la ROM: `f0fa928a688ef0f55ba45c22663436eb4dc8887b0a68e0dc9e25e911188d01b9`.
+- [Manual e instrucciones](LEEME.md)
+- [Atlas ilustrado (PDF)](NEPTUNO_ATACA_atlas.pdf)
+- [Folleto de referencia (PDF)](NEPTUNO_ATACA_folleto_referencia.pdf)
+- [Notas técnicas](NOTAS_TECNICAS.md) · [Recursos](RECURSOS.md)
+- [Carátula original PNG](arte/caratula_oficial.png) · [Sheet industrial Cielo Rojo PNG](arte/cielo_rojo_sheet_industrial.png)
+- [Código Z80 y generadores](proyecto/) · [Banda sonora WAV](wav/) · [Pruebas](pruebas/)
 
-Código Z80, generadores Python y banda sonora PSG original. Código bajo licencia MIT; ilustraciones, música y recursos artísticos con derechos separados.
+Los PDF originales se conservan; pueden contener referencias históricas a V0.7. El binario V1.0 es idéntico al de esa revisión final.
 
-© 2026 Tony C. Ware.
+## Compilación reproducible
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 proyecto/build.py
+sha256sum NEPTUNO_ATACA_SMS_V1.0.sms proyecto/build/NEPTUNO_ATACA_SMS_V1.0.sms
+```
+
+El ensamblador Z80 incluido permite compilar sin SjASMPlus. El checksum Sega es `0x2575`. SHA-256 de la ROM:
+
+```text
+f0fa928a688ef0f55ba45c22663436eb4dc8887b0a68e0dc9e25e911188d01b9
+```
+
+La prueba de humo usa el emulador mínimo incluido: `python3 pruebas/emulador/prueba_humo.py`. No sustituye a la validación en consola física.
+
+## Licencias
+
+Código [MIT](LICENSE). Arte, música y otros recursos con [derechos separados](DERECHOS.md).
+
+**© 2026 Tony C. Ware.**

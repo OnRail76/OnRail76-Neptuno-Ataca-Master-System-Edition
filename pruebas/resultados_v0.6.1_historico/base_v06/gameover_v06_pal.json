@@ -1,0 +1,7 @@
+{
+  "region": "pal",
+  "sha256": "47108d423fa1a40345de850add076251eea6c8cc9288d41e8b2c4373bbe5a76b",
+  "ram_modified": false,
+  "gameover_release_press": true,
+  "frames_until_gameover": 393
+}

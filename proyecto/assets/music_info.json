@@ -1,0 +1,82 @@
+{
+  "compositor": "Tony C. Ware",
+  "año": 2026,
+  "temas": [
+    {
+      "tema": 0,
+      "titulo": "Neptuno ataca (título)",
+      "pasos": 128,
+      "cuadros_base": 5
+    },
+    {
+      "tema": 1,
+      "titulo": "Rumbo a Cartagena (fase 1)",
+      "pasos": 128,
+      "cuadros_base": 5
+    },
+    {
+      "tema": 2,
+      "titulo": "Egeo (fase 2)",
+      "pasos": 128,
+      "cuadros_base": 5
+    },
+    {
+      "tema": 3,
+      "titulo": "Damasco (fase 3)",
+      "pasos": 128,
+      "cuadros_base": 5
+    },
+    {
+      "tema": 4,
+      "titulo": "Nocturno de Sena (fase 4)",
+      "pasos": 128,
+      "cuadros_base": 6
+    },
+    {
+      "tema": 5,
+      "titulo": "Flamenco de fuego (fase 5)",
+      "pasos": 128,
+      "cuadros_base": 4
+    },
+    {
+      "tema": 6,
+      "titulo": "Amanecer en el mar (final)",
+      "pasos": 128,
+      "cuadros_base": 6
+    },
+    {
+      "jefe": 1,
+      "titulo": "Acero sumergido",
+      "pasos": 64
+    },
+    {
+      "jefe": 2,
+      "titulo": "Tormenta egea",
+      "pasos": 64
+    },
+    {
+      "jefe": 3,
+      "titulo": "Fortaleza del desierto",
+      "pasos": 64
+    },
+    {
+      "jefe": 4,
+      "titulo": "Torre de acero",
+      "pasos": 64
+    },
+    {
+      "jefe": 5,
+      "titulo": "Última batalla",
+      "pasos": 64
+    }
+  ],
+  "tempo_cuadros": [
+    5,
+    5,
+    5,
+    5,
+    6,
+    4,
+    6
+  ]
+}

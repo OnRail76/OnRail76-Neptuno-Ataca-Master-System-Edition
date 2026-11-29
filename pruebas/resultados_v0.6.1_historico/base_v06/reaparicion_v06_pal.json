@@ -1,0 +1,15 @@
+{
+  "region": "pal",
+  "rom_sha256": "47108d423fa1a40345de850add076251eea6c8cc9288d41e8b2c4373bbe5a76b",
+  "ram_modified": false,
+  "pause_frames": 25,
+  "pause_seconds": 0.5,
+  "invulnerable_frames": 100,
+  "invulnerable_seconds": 2.0,
+  "world_and_controls_frozen": true,
+  "respawn_position": [
+    84,
+    152
+  ],
+  "visible_and_hidden_frames": true
+}
